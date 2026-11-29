@@ -1,0 +1,2 @@
+Model,Training Accuracy,Validation Accuracy,Test Accuracy,Training Loss,Validation Loss,Test Loss,Generalisation Gap,Parameters,Epochs
+Baseline CNN,95.37333333333333,68.48,68.82,0.13885494466045534,1.6385431357576876,1.6575146583235187,26.55333333333334,60362,30
