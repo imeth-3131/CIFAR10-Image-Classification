@@ -1,0 +1,2 @@
+Model,Training Accuracy,Validation Accuracy,Test Accuracy,Training Loss,Validation Loss,Test Loss,Generalisation Gap,Parameters
+CNN with Dropout,86.66666666666667,75.34,75.74,0.4018611214758659,0.7256415524060214,0.723091944957235,10.926666666666677,60362

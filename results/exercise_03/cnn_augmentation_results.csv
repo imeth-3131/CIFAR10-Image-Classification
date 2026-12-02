@@ -1,0 +1,2 @@
+Model,Training Accuracy,Validation Accuracy,Test Accuracy,Training Loss,Validation Loss,Test Loss,Generalisation Gap,Parameters
+CNN with Data Augmentation,77.07777777777778,74.32,74.87,0.6673818464306268,0.7481628328184539,0.7472679222085673,2.2077777777777783,60362
