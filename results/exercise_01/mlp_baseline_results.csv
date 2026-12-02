@@ -1,0 +1,2 @@
+Model,Training Accuracy,Validation Accuracy,Test Accuracy,Training Loss,Validation Loss,Test Loss,Generalisation Gap,Parameters,Training Time (Seconds)
+MLP,93.58666666666667,51.62,51.64,0.1824956017715687,3.255945898309539,3.258457253693016,41.94666666666667,1707274,366.59381527000005
